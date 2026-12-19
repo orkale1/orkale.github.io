@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "devise": "EUR",
+  "prestations": [
+    {
+      "id": "fuites-eau",
+      "titre": "Fuites d'eau",
+      "tarifs": []
+    },
+    {
+      "id": "debouchage",
+      "titre": "Débouchage",
+      "tarifs": []
+    },
+    {
+      "id": "chauffe-eau",
+      "titre": "Chauffe-eau",
+      "tarifs": [
+        {
+          "id": "groupe-securite",
+          "libelle": "Remplacement de groupe de sécurité défectueux",
+          "prix": 59,
+          "type": "fixe"
+        },
+        {
+          "id": "circuit-electrique",
+          "libelle": "Réparation des circuits électriques du chauffe-eau",
+          "prix": 120,
+          "type": "a_partir_de"
+        }
+      ]
+    },
+    {
+      "id": "wc-sanitaires",
+      "titre": "WC et sanitaires",
+      "tarifs": []
+    },
+    {
+      "id": "salle-de-bains",
+      "titre": "Salle de bains",
+      "tarifs": []
+    },
+    {
+      "id": "radiateurs",
+      "titre": "Radiateurs",
+      "tarifs": []
+    }
+  ]
+}
