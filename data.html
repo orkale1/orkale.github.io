@@ -70,11 +70,12 @@
 
 /* Orkale : fondu discret entre les pages */
 html{background:#CFCFCF}
-body{opacity:1;transition:opacity 260ms ease-in-out}
-body.orkale-leaving{opacity:0;pointer-events:none}
-body.orkale-entering{animation:orkale-page-in 520ms ease-out both}
+body{opacity:1}
+body > main,body > footer{opacity:1;transition:opacity 260ms ease-in-out}
+body.orkale-leaving > main,body.orkale-leaving > footer{opacity:0;pointer-events:none}
+body.orkale-entering > main,body.orkale-entering > footer{animation:orkale-page-in 520ms ease-out both}
 @keyframes orkale-page-in{from{opacity:0}to{opacity:1}}
-@media(prefers-reduced-motion:reduce){body{transition:none!important}body.orkale-entering{animation:none!important}}
+@media(prefers-reduced-motion:reduce){body > main,body > footer{transition:none!important}body.orkale-entering > main,body.orkale-entering > footer{animation:none!important}}
 
 /* Separateur discret entre FAQ et Journal */
 .header .nav .nav-separator{display:inline-block!important;width:5px!important;height:5px!important;flex:0 0 5px!important;align-self:center!important;border-radius:50%!important;background:#10292f!important;margin:0 1px!important;opacity:.9!important}
