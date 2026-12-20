@@ -25,7 +25,7 @@
         {
           "id": "circuit-electrique",
           "libelle": "Réparation des circuits électriques du chauffe-eau",
-          "prix": 112342341,
+          "prix": 1292994,
           "type": "a_partir_de"
         }
       ]
@@ -33,7 +33,14 @@
     {
       "id": "wc-sanitaires",
       "titre": "WC et sanitaires",
-      "tarifs": []
+      "tarifs": [
+        {
+          "id": "prestation-1797724851591",
+          "libelle": "Nouvelle prestation",
+          "prix": null,
+          "type": "sur_devis"
+        }
+      ]
     },
     {
       "id": "salle-de-bains",
